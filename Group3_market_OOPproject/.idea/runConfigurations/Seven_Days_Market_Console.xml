@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Seven Days Market (Console)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="market.game.Main" />
+    <module name="market" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
