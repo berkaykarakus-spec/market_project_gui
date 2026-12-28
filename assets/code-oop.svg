@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 356" width="820" height="356">
+  <rect width="820" height="356" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <!-- Titlebar -->
+  <rect width="820" height="42" rx="14" fill="#0b1220"/>
+  <rect y="28" width="820" height="14" fill="#0b1220"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+  <text x="410" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#34d399">game/EndingCalculator.java &amp; staff/StaffManager.java</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+    <text x="20" y="72" fill="#64748b">3</text>
+    <text x="52" y="72"><tspan fill="#c084fc">public class</tspan> <tspan fill="#34d399">EndingCalculator</tspan> <tspan fill="#e2e8f0">{</tspan></text>
+    <text x="20" y="96" fill="#64748b">4</text>
+    <text x="80" y="96"><tspan fill="#c084fc">public</tspan> String <tspan fill="#38bdf8">determineEnding</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#7dd3fc">int</tspan> <tspan fill="#fbbf24">finalCash</tspan><tspan fill="#e2e8f0">) {</tspan></text>
+    <text x="20" y="120" fill="#64748b">5</text>
+    <text x="108" y="120"><tspan fill="#c084fc">if</tspan><tspan fill="#e2e8f0"> (finalCash &lt;= </tspan><tspan fill="#fb923c">0</tspan><tspan fill="#e2e8f0">)     </tspan><tspan fill="#c084fc">return</tspan> <tspan fill="#86efac">&quot;BANKRUPTCY - The store has closed.&quot;</tspan><tspan fill="#e2e8f0">;</tspan></text>
+    <text x="20" y="144" fill="#64748b">6</text>
+    <text x="108" y="144"><tspan fill="#c084fc">if</tspan><tspan fill="#e2e8f0"> (finalCash &lt; </tspan><tspan fill="#fb923c">20000</tspan><tspan fill="#e2e8f0">) </tspan><tspan fill="#c084fc">return</tspan> <tspan fill="#86efac">&quot;TOUGH WEEK - Below starting balance.&quot;</tspan><tspan fill="#e2e8f0">;</tspan></text>
+    <text x="20" y="168" fill="#64748b">7</text>
+    <text x="108" y="168"><tspan fill="#c084fc">if</tspan><tspan fill="#e2e8f0"> (finalCash &lt; </tspan><tspan fill="#fb923c">30000</tspan><tspan fill="#e2e8f0">) </tspan><tspan fill="#c084fc">return</tspan> <tspan fill="#86efac">&quot;LOCAL SHOPKEEPER - Capital intact.&quot;</tspan><tspan fill="#e2e8f0">;</tspan></text>
+    <text x="20" y="192" fill="#64748b">8</text>
+    <text x="108" y="192"><tspan fill="#c084fc">if</tspan><tspan fill="#e2e8f0"> (finalCash &lt; </tspan><tspan fill="#fb923c">40000</tspan><tspan fill="#e2e8f0">) </tspan><tspan fill="#c084fc">return</tspan> <tspan fill="#86efac">&quot;SUCCESSFUL ENTREPRENEUR - Second store near.&quot;</tspan><tspan fill="#e2e8f0">;</tspan></text>
+    <text x="20" y="216" fill="#64748b">9</text>
+    <text x="108" y="216"><tspan fill="#c084fc">if</tspan><tspan fill="#e2e8f0"> (finalCash &lt; </tspan><tspan fill="#fb923c">45000</tspan><tspan fill="#e2e8f0">) </tspan><tspan fill="#c084fc">return</tspan> <tspan fill="#86efac">&quot;MARKET LEADER - Neighborhood favorite.&quot;</tspan><tspan fill="#e2e8f0">;</tspan></text>
+    <text x="20" y="240" fill="#64748b">10</text>
+    <text x="108" y="240"><tspan fill="#c084fc">return</tspan> <tspan fill="#86efac">&quot;RETAIL TYCOON - Ready to open a chain!&quot;</tspan><tspan fill="#e2e8f0">;</tspan></text>
+    <text x="20" y="264" fill="#64748b">11</text>
+    <text x="52" y="264" fill="#e2e8f0">}</text>
+
+    <line x1="20" y1="280" x2="800" y2="280" stroke="#334155" stroke-dasharray="4 4"/>
+
+    <text x="20" y="304" fill="#64748b">44</text>
+    <text x="52" y="304" fill="#64748b">// Java calls the correct calculatePay method for each employee in the list.</text>
+    <text x="20" y="328" fill="#64748b">45</text>
+    <text x="52" y="328"><tspan fill="#c084fc">public int</tspan> <tspan fill="#38bdf8">dailyWages</tspan><tspan fill="#e2e8f0">() { </tspan><tspan fill="#c084fc">for</tspan><tspan fill="#e2e8f0"> (Employee e : employees) total += e.</tspan><tspan fill="#38bdf8">calculatePay</tspan><tspan fill="#e2e8f0">(); </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> total; }</tspan></text>
+  </g>
+</svg>
