@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320">
+  <rect width="860" height="320" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Sidebar mockup -->
+  <rect x="0" y="0" width="196" height="320" rx="14" fill="#112233"/>
+  <rect x="182" y="0" width="14" height="320" fill="#112233"/>
+  <g transform="translate(20, 24)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <rect x="0" y="0" width="32" height="32" rx="8" fill="#10b981"/>
+    <text x="16" y="21" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">7D</text>
+    <text x="42" y="15" font-size="13" font-weight="800" fill="#ffffff">SEVEN DAYS</text>
+    <text x="42" y="29" font-size="8.5" font-weight="700" fill="#5eead4">MARKET SIMULATOR</text>
+
+    <!-- Day Progress -->
+    <rect x="0" y="50" width="156" height="44" rx="8" fill="#1a2e44" stroke="#2c4660"/>
+    <text x="10" y="68" font-size="9.5" font-weight="700" fill="#e2e8f0">DAY 3 OF 7  •  2 DONE</text>
+    <rect x="10" y="77" width="136" height="7" rx="3.5" fill="#0f1c2b"/>
+    <rect x="10" y="77" width="48" height="7" rx="3.5" fill="#10b981"/>
+
+    <!-- Nav items -->
+    <rect x="0" y="114" width="156" height="32" rx="7" fill="#0d9488"/>
+    <rect x="0" y="121" width="3" height="18" rx="1.5" fill="#a7f3d0"/>
+    <text x="14" y="135" font-size="11.5" font-weight="700" fill="#ffffff">Overview &amp; News</text>
+
+    <text x="14" y="168" font-size="11.5" fill="#cbd5e1">Stock &amp; Prices</text>
+    <text x="14" y="196" font-size="11.5" fill="#cbd5e1">Staff Management</text>
+    <text x="14" y="224" font-size="11.5" fill="#cbd5e1">Daily Reports</text>
+
+    <rect x="0" y="252" width="156" height="24" rx="6" fill="#1a3046"/>
+    <text x="78" y="268" text-anchor="middle" font-size="10.5" fill="#cbd5e1">Weekly Summary</text>
+  </g>
+
+  <!-- Main dashboard mockup -->
+  <g transform="translate(218, 22)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <!-- Top header bar -->
+    <rect x="0" y="0" width="620" height="48" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="16" y="22" font-size="14" font-weight="700" fill="#f8fafc">Morning Overview</text>
+    <text x="16" y="38" font-size="10" fill="#94a3b8">Day 3 of 7  •  Fixed daily overhead: 350 TL</text>
+    <rect x="380" y="12" width="62" height="24" rx="12" fill="#0f172a" stroke="#475569"/>
+    <text x="411" y="28" text-anchor="middle" font-size="10" font-weight="700" fill="#38bdf8">EN | TR</text>
+    <rect x="454" y="10" width="150" height="28" rx="8" fill="#10b981"/>
+    <text x="529" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Open Store (Day 3)</text>
+
+    <!-- KPI Cards -->
+    <g transform="translate(0, 62)">
+      <rect x="0" y="0" width="146" height="68" rx="10" fill="#1e293b" stroke="#334155"/>
+      <text x="12" y="20" font-size="9" font-weight="700" fill="#94a3b8">CASH BALANCE</text>
+      <text x="12" y="46" font-size="18" font-weight="800" fill="#34d399">23,480 TL</text>
+
+      <rect x="158" y="0" width="146" height="68" rx="10" fill="#1e293b" stroke="#334155"/>
+      <text x="170" y="20" font-size="9" font-weight="700" fill="#94a3b8">WEEKLY NET PROFIT</text>
+      <text x="170" y="46" font-size="18" font-weight="800" fill="#38bdf8">+3,480 TL</text>
+
+      <rect x="316" y="0" width="146" height="68" rx="10" fill="#1e293b" stroke="#334155"/>
+      <text x="328" y="20" font-size="9" font-weight="700" fill="#94a3b8">QUEUE COVERAGE</text>
+      <text x="328" y="46" font-size="18" font-weight="800" fill="#fbbf24">2 Cashiers</text>
+
+      <rect x="474" y="0" width="146" height="68" rx="10" fill="#1e293b" stroke="#334155"/>
+      <text x="486" y="20" font-size="9" font-weight="700" fill="#94a3b8">INVENTORY</text>
+      <text x="486" y="46" font-size="18" font-weight="800" fill="#a78bfa">242 units</text>
+    </g>
+
+    <!-- Bottom Cards: Newspaper & Chart -->
+    <rect x="0" y="144" width="286" height="130" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="14" y="168" font-size="10" font-weight="700" fill="#fbbf24">THE NEIGHBORHOOD POST  •  ISSUE 03/07</text>
+    <text x="14" y="192" font-size="14" font-weight="800" fill="#f8fafc">Heatwave hits town</text>
+    <text x="14" y="212" font-size="10.5" fill="#94a3b8">It is 40 degrees outside. Shoppers are</text>
+    <text x="14" y="227" font-size="10.5" fill="#94a3b8">looking for cold drinks today.</text>
+    <rect x="14" y="242" width="178" height="20" rx="5" fill="#133a33"/>
+    <text x="22" y="256" font-size="9.5" font-weight="700" fill="#34d399">EFFECT: Demand for Drinks +%</text>
+
+    <rect x="300" y="144" width="320" height="130" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="314" y="168" font-size="10" font-weight="700" fill="#e2e8f0">WEEKLY PERFORMANCE (WeeklyChartPanel)</text>
+    <!-- Bars -->
+    <rect x="332" y="216" width="26" height="42" rx="4" fill="#10b981"/>
+    <rect x="364" y="232" width="26" height="26" rx="4" fill="#38bdf8"/>
+    <rect x="420" y="194" width="26" height="64" rx="4" fill="#10b981"/>
+    <rect x="452" y="218" width="26" height="40" rx="4" fill="#38bdf8"/>
+    <rect x="508" y="206" width="26" height="52" rx="4" fill="#10b981" opacity="0.45"/>
+    <rect x="540" y="224" width="26" height="34" rx="4" fill="#38bdf8" opacity="0.45"/>
+    <text x="360" y="268" text-anchor="middle" font-size="9" fill="#94a3b8">D1</text>
+    <text x="448" y="268" text-anchor="middle" font-size="9" fill="#94a3b8">D2</text>
+    <text x="536" y="268" text-anchor="middle" font-size="9" fill="#94a3b8">D3</text>
+  </g>
+</svg>
