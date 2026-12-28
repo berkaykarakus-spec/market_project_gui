@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 432" width="820" height="432">
+  <rect width="820" height="432" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <!-- Titlebar -->
+  <rect width="820" height="42" rx="14" fill="#0b1220"/>
+  <rect y="28" width="820" height="14" fill="#0b1220"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+  <text x="410" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#34d399">game/GameEngine.java — 7-Day Simulation Loop</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+    <text x="20" y="72" fill="#64748b">49</text>
+    <text x="52" y="72"><tspan fill="#c084fc">public void</tspan> <tspan fill="#38bdf8">play</tspan><tspan fill="#e2e8f0">() {</tspan></text>
+
+    <text x="20" y="96" fill="#64748b">50</text>
+    <text x="80" y="96"><tspan fill="#38bdf8">startMarket</tspan><tspan fill="#e2e8f0">();</tspan></text>
+
+    <text x="20" y="122" fill="#64748b">53</text>
+    <text x="80" y="122"><tspan fill="#c084fc">for</tspan> <tspan fill="#e2e8f0">(</tspan><tspan fill="#7dd3fc">int</tspan> <tspan fill="#fbbf24">day</tspan> <tspan fill="#e2e8f0">= </tspan><tspan fill="#fb923c">1</tspan><tspan fill="#e2e8f0">; day &lt;= DAYS; day++) {</tspan></text>
+
+    <text x="20" y="146" fill="#64748b">54</text>
+    <text x="108" y="146"><tspan fill="#e2e8f0">ledger.</tspan><tspan fill="#38bdf8">beginDay</tspan><tspan fill="#e2e8f0">();</tspan></text>
+
+    <text x="20" y="170" fill="#64748b">55</text>
+    <text x="108" y="170"><tspan fill="#e2e8f0">DayEffects effects = </tspan><tspan fill="#38bdf8">showNews</tspan><tspan fill="#e2e8f0">(day);  </tspan><tspan fill="#64748b">// Polymorphic event</tspan></text>
+
+    <text x="20" y="194" fill="#64748b">56</text>
+    <text x="108" y="194"><tspan fill="#e2e8f0">stockMenu.</tspan><tspan fill="#38bdf8">showWarnings</tspan><tspan fill="#e2e8f0">(day);</tspan></text>
+
+    <text x="20" y="218" fill="#64748b">57</text>
+    <text x="108" y="218"><tspan fill="#c084fc">if</tspan> <tspan fill="#e2e8f0">(!</tspan><tspan fill="#38bdf8">prepareMarket</tspan><tspan fill="#e2e8f0">(day, effects)) </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0">;</tspan></text>
+
+    <text x="20" y="242" fill="#64748b">58</text>
+    <text x="108" y="242"><tspan fill="#38bdf8">runDay</tspan><tspan fill="#e2e8f0">(day, effects);</tspan></text>
+
+    <text x="20" y="266" fill="#64748b">59</text>
+    <text x="80" y="266" fill="#e2e8f0">}</text>
+
+    <text x="20" y="290" fill="#64748b">60</text>
+    <text x="80" y="290"><tspan fill="#38bdf8">showFinal</tspan><tspan fill="#e2e8f0">();</tspan></text>
+
+    <text x="20" y="314" fill="#64748b">61</text>
+    <text x="52" y="314" fill="#e2e8f0">}</text>
+
+    <text x="20" y="346" fill="#64748b">101</text>
+    <text x="52" y="346"><tspan fill="#c084fc">private void</tspan> <tspan fill="#38bdf8">runDay</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#7dd3fc">int</tspan> <tspan fill="#fbbf24">day</tspan><tspan fill="#e2e8f0">, DayEffects </tspan><tspan fill="#fbbf24">effects</tspan><tspan fill="#e2e8f0">) {</tspan></text>
+
+    <text x="20" y="370" fill="#64748b">102</text>
+    <text x="80" y="370"><tspan fill="#e2e8f0">List&lt;SaleResult&gt; visits = checkout.</tspan><tspan fill="#38bdf8">simulateDay</tspan><tspan fill="#e2e8f0">(stock, catalog, effects, staff.</tspan><tspan fill="#38bdf8">cashierCount</tspan><tspan fill="#e2e8f0">(), random);</tspan></text>
+
+    <text x="20" y="394" fill="#64748b">108</text>
+    <text x="80" y="394"><tspan fill="#7dd3fc">int</tspan> <tspan fill="#e2e8f0">waste = stock.</tspan><tspan fill="#38bdf8">discardExpired</tspan><tspan fill="#e2e8f0">(day);</tspan></text>
+
+    <text x="20" y="418" fill="#64748b">109</text>
+    <text x="80" y="418"><tspan fill="#e2e8f0">DailyReport report = ledger.</tspan><tspan fill="#38bdf8">closeDay</tspan><tspan fill="#e2e8f0">(FIXED_COST, waste, staff.</tspan><tspan fill="#38bdf8">dailyWages</tspan><tspan fill="#e2e8f0">(), staff.</tspan><tspan fill="#38bdf8">cleanerCount</tspan><tspan fill="#e2e8f0">());</tspan></text>
+  </g>
+</svg>
