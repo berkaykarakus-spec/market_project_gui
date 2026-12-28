@@ -19,7 +19,7 @@
   <rect x="1.5" y="1.5" width="897" height="257" rx="15" fill="none" stroke="#1e4e5f" stroke-width="1.5"/>
 
   <!-- Mini KPI card mockups on the right -->
-  <g transform="translate(600, 48)">
+  <g transform="translate(612, 48)">
     <rect x="0" y="0" width="122" height="72" rx="10" fill="#132e3f" stroke="#28586e"/>
     <text x="14" y="24" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#94a3b8">STARTING CASH</text>
     <text x="14" y="52" font-family="-apple-system, sans-serif" font-size="18" font-weight="800" fill="#34d399">20,000 TL</text>
@@ -45,11 +45,12 @@
     <text x="58" y="38" font-family="-apple-system, sans-serif" font-size="12" fill="#94a3b8">Retail Market Management Simulator</text>
   </g>
 
-  <text x="56" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff">Seven Days Market</text>
-  <text x="58" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#cbd5e1">OOP simulation engine with a modern animated Swing dashboard &amp; live EN/TR UI</text>
+  <text x="56" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">Seven Days Market</text>
+  <text x="58" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#cbd5e1">OOP simulation engine with animated Swing dashboard</text>
+  <text x="58" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#94a3b8">and instant English / Turkish bilingual interface</text>
 
   <!-- Pills -->
-  <g transform="translate(56, 200)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+  <g transform="translate(56, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
     <rect x="0" y="0" width="96" height="26" rx="13" fill="#133a33" stroke="#10b981"/>
     <text x="48" y="17" text-anchor="middle" fill="#a7f3d0">Java Swing</text>
 
